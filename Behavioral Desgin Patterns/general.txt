@@ -1,0 +1,10 @@
+#Behavioral Design Pattens
+
+Defn => How to Objects Inteact with Each Other
+
+These patterns:
+1. Define how objects collaborate to complete a task
+2. Manage the flow of control between objects efficiently
+3. Ensure structured & organized communication
+
+they focus on how objects communicate and work together
